@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container dashboard-container">
+
+        <div class="welcome-section">
+            <h1>Dashboard</h1>
+            <p>Welcome to your personal account!</p>
+            <p>You have successfully logged in.</p>
+        </div>
+
+        <div class="form-section dashboard-content">
+            <h2>Hello, <span id="userName">User</span>!</h2>
+
+            <div class="user-details">
+                <p><strong>Name:</strong> <span id="name"></span></p>
+                <p><strong>Email:</strong> <span id="email"></span></p>
+            </div>
+
+            <p class="dashboard-note">
+                Your account is secure. You can now access your dashboard.
+            </p>
+
+            <button id="logoutBtn" class="submit-btn">
+                Logout
+            </button>
+
+            <p id="dashboardMessage" class="message"></p>
+        </div>
+
+    </div>
+
+    <script src="/dashboard.js"></script>
+</body>
+</html>
